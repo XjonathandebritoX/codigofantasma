@@ -1,0 +1,82 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE } from '../../lib/site';
+import { getCurriculum } from '../../lib/curriculum/load';
+
+const curriculum = getCurriculum();
+---
+
+<BaseLayout title="Catálogo de cursos" description="Catálogo de cursos do #CódigoFantasma. Atualmente: #CódigoFantasma — Python para todos.">
+  <section class="page-head">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Navegação estrutural">
+        <ol>
+          <li><a href="/">Início</a></li>
+          <li aria-current="page">Cursos</li>
+        </ol>
+      </nav>
+      <h1>Catálogo de cursos</h1>
+      <p class="lead">Plataforma preparada para múltiplos cursos. O primeiro curso é <strong>#CódigoFantasma — Python para todos</strong>.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <article class="card card--link card--accent" href="/curso/python/">
+        <div class="card__top">
+          <h3>#CódigoFantasma — Python para todos</h3>
+          <span class="tag tag--accent">Disponível</span>
+        </div>
+        <p class="lead">Formação integral em Python: do zero à engenharia avançada.</p>
+        <div class="card__meta">
+          <span>17 módulos obrigatórios</span>
+          <span>14 especializações</span>
+          <span>820 aulas</span>
+          <span>3.415 horas</span>
+        </div>
+        <div class="tags">
+          <span class="tag">Python</span>
+          <span class="tag">Engenharia de software</span>
+          <span class="tag">Dados</span>
+          <span class="tag">Web</span>
+          <span class="tag">Automação</span>
+          <span class="tag">IA</span>
+          <span class="tag">Segurança</span>
+          <span class="tag">Linux</span>
+        </div>
+        <div class="card__footer">
+          <span>Nível: iniciante a avançado</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </div>
+      </article>
+
+      <div class="empty-state" style="margin-top: var(--gap-6);">
+        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="color: var(--ink-3);"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+        <p>Novos cursos serão adicionados futuramente.</p>
+        <p style="font-size: var(--step--1); color: var(--ink-3);">A arquitetura da plataforma suporta múltiplos cursos com identificadores estáveis, versionamento e pré-requisitos.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--band">
+    <div class="container">
+      <header class="section__head">
+        <h2>Arquitetura multi-curso</h2>
+      </header>
+      <div class="grid grid--3">
+        <article class="card">
+          <h3>Identificadores estáveis</h3>
+          <p>Cada curso, módulo, unidade e aula possui ID permanente para URLs, progresso e referências.</p>
+        </article>
+        <article class="card">
+          <h3>Progresso isolado</h3>
+          <p>Progresso salvo por curso. Especializações têm progresso independente do núcleo.</p>
+        </article>
+        <article class="card">
+          <h3>Busca unificada</h3>
+          <p>Índice de busca abrange todos os cursos, com filtros por curso, módulo, tecnologia.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

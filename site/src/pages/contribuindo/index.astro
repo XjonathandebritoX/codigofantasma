@@ -1,0 +1,159 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE } from '../../lib/site';
+---
+
+<BaseLayout title="Contribuindo — #CódigoFantasma" description="Guia de contribuição para o #CódigoFantasma: como reportar problemas, propor melhorias, contribuir com código, currículo ou documentação.">
+  <section class="page-head">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Navegação estrutural">
+        <ol>
+          <li><a href="/">Início</a></li>
+          <li aria-current="page">Contribuindo</li>
+        </ol>
+      </nav>
+      <h1>Contribuindo com o #CódigoFantasma</h1>
+      <p class="lead">Obrigado por considerar contribuir! Este guia explica como participar do projeto de forma efetiva.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>Código de conduta</h2>
+      <p>Este projeto adere ao <a href="/codigo-de-conduta/">Código de Conduta</a>. Ao participar, você concorda em manter um ambiente respeitoso e inclusivo.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>Formas de contribuir</h2>
+      <div class="grid grid--3">
+        <article class="card">
+          <h3>🐛 Reportar bugs</h3>
+          <p>Encontrou um erro? <a href="https://github.com/XjonathandebritoX/codigofantasma/issues/new?template=bug_report.md" target="_blank" rel="noopener">Abra uma issue</a> com passos para reproduzir, comportamento esperado e real, screenshots se aplicável.</p>
+        </article>
+        <article class="card">
+          <h3>💡 Propor melhorias</h3>
+          <p>Tem uma ideia? <a href="https://github.com/XjonathandebritoX/codigofantasma/issues/new?template=feature_request.md" target="_blank" rel="noopener">Abra uma feature request</a> descrevendo o problema que resolve e a solução proposta.</p>
+        </article>
+        <article class="card">
+          <h3>📝 Melhorar documentação</h3>
+          <p>Typos, explicações confusas, exemplos faltando — PRs na pasta <code>docs/</code> e páginas institucionais são bem-vindos.</p>
+        </article>
+        <article class="card">
+          <h3>🎓 Contribuir com currículo</h3>
+          <p>Revisar aulas, adicionar exercícios, corrigir referências, expandir glossários. Veja <a href="/documentacao/autoria/">guia de autoria</a>.</p>
+        </article>
+        <article class="card">
+          <h3>💻 Código</h3>
+          <p>Correções, performance, acessibilidade, testes. Siga os padrões do projeto: TypeScript strict, ESLint, Prettier.</p>
+        </article>
+        <article class="card">
+          <h3>🧪 Testes</h3>
+          <p>Adicionar testes unitários (Vitest) ou E2E (Playwright) para funcionalidades existentes ou novas.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--band">
+    <div class="container">
+      <h2>Fluxo de contribuição</h2>
+      <ol style="display: grid; gap: var(--gap-4); margin-top: var(--gap-4);">
+        <li class="card">
+          <strong>1. Fork e clone</strong>
+          <pre><code>git clone https://github.com/SEU-USUARIO/codigofantasma.git
+cd codigofantasma/site
+npm ci</code></pre>
+        </li>
+        <li class="card">
+          <strong>2. Crie uma branch</strong>
+          <pre><code>git checkout -b feature/nome-da-feature
+# ou fix/correcao-do-bug</code></pre>
+        </li>
+        <li class="card">
+          <strong>3. Faça as alterações</strong>
+          <p>Escreva código limpo, adicione testes, atualize documentação se necessário.</p>
+        </li>
+        <li class="card">
+          <strong>4. Valide localmente</strong>
+          <pre><code>npm run check
+npm run test
+npm run build</code></pre>
+        </li>
+        <li class="card">
+          <strong>5. Commit e push</strong>
+          <pre><code>git add .
+git commit -m "feat: descrição clara da mudança"
+git push origin feature/nome-da-feature</code></pre>
+        </li>
+        <li class="card">
+          <strong>6. Abra Pull Request</strong>
+          <p>Preencha o template, referencie issues relacionadas, aguarde revisão.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>Padrões do projeto</h2>
+      <div class="grid grid--2">
+        <article class="card">
+          <h3>TypeScript</h3>
+          <ul>
+            <li><code>strict: true</code> no tsconfig</li>
+            <li>Não use <code>any</code> — tipagem explícita</li>
+            <li><code>noUnusedLocals/Parameters: true</code></li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Astro</h3>
+          <ul>
+            <li>Componentes <code>.astro</code> para UI</li>
+            <li>Scripts em <code>src/scripts/</code> (vanilla JS)</li>
+            <li>Estilos globais em <code>src/styles/global.css</code></li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>CSS</h3>
+          <ul>
+            <li>Custom properties (design tokens)</li>
+            <li>Mobile-first com <code>clamp()</code></li>
+            <li>Monocromático: apenas preto/branco/opacidades</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Commits</h3>
+          <ul>
+            <li>Conventional Commits: <code>feat:</code>, <code>fix:</code>, <code>docs:</code>, <code>refactor:</code>, <code>test:</code></li>
+            <li>Mensagens em português brasileiro</li>
+            <li>Uma mudança lógica por commit</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>Contribuindo com o currículo</h2>
+      <p>O currículo é derivado do <code>PYTHON_ATLAS_Formacao_Integral.docx</code>. Para alterar a estrutura:</p>
+      <ol>
+        <li>Edite o DOCX original (mantido no repositório em <code>docs/</code>)</li>
+        <li>Execute <code>npm run curriculum:generate</code> para extrair e validar</li>
+        <li>O script falha se houver divergências (módulos, aulas, cargas horárias)</li>
+        <li>Para produzir conteúdo de aulas, edite os arquivos gerados em <code>src/data/</code> ou use o pipeline de geração</li>
+      </ol>
+      <p><strong>Importante:</strong> Não edite arquivos <code>*.generated.json</code> manualmente — eles são sobrescritos no build.</p>
+    </div>
+  </section>
+
+  <section class="section section--band">
+    <div class="container" style="text-align: center;">
+      <h2>Dúvidas?</h2>
+      <p class="lead" style="max-width: 600px; margin: 0 auto var(--gap-4);">Abra uma <a href="https://github.com/XjonathandebritoX/codigofantasma/discussions" target="_blank" rel="noopener">Discussão no GitHub</a> ou consulte a <a href="/documentacao/">documentação técnica</a>.</p>
+      <a href="https://github.com/XjonathandebritoX/codigofantasma/discussions" target="_blank" rel="noopener" class="btn btn--primary">Ir para Discussões</a>
+    </div>
+  </section>
+</BaseLayout>

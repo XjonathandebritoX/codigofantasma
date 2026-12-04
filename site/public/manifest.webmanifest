@@ -1,0 +1,21 @@
+{
+  "name": "#CódigoFantasma — Python para todos",
+  "short_name": "#CódigoFantasma",
+  "description": "Plataforma educacional open-source de alta qualidade. Formação integral em Python: do zero à engenharia avançada.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#000000",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/brand/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education", "reference"],
+  "lang": "pt-BR",
+  "dir": "ltr"
+}

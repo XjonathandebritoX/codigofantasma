@@ -1,0 +1,29 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE, url } from '../lib/site';
+---
+
+<BaseLayout title="Página não encontrada — #CódigoFantasma" description="A página que você procura não existe. Volte à página inicial ou use a busca." noindex>
+  <section class="section" style="min-height: 60vh; display: flex; align-items: center; justify-content: center; text-align: center;">
+    <div class="container">
+      <div style="display: grid; gap: var(--gap-4);">
+        <h1 style="font-size: clamp(4rem, 12vw, 8rem); line-height: 1; margin: 0; font-variation-settings: 'SOFT' 80, 'WONK' 2;">404</h1>
+        <h2 style="font-size: var(--step-3); margin: 0;">Página não encontrada</h2>
+        <p class="lead" style="max-width: 400px; margin: 0 auto;">O conteúdo que você procura não existe ou foi movido.</p>
+        <div class="btn-group" style="justify-content: center; flex-wrap: wrap;">
+          <a href="/" class="btn btn--primary">Voltar à página inicial</a>
+          <a href="/busca/" class="btn btn--ghost">Buscar conteúdo</a>
+          <a href="/curso/python/" class="btn btn--ghost">Ir para o curso</a>
+        </div>
+        <p class="muted" style="margin-top: var(--gap-6); font-size: var(--step--1);">
+          Verifique a URL ou <a href="https://github.com/XjonathandebritoX/codigofantasma/issues/new?template=broken_link.md" target="_blank" rel="noopener">reporte o link quebrado</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    // Log 404 para debugging (apenas console local)
+    console.warn('[404]', window.location.pathname + window.location.search);
+  </script>
+</BaseLayout>

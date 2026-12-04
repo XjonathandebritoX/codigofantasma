@@ -1,0 +1,138 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { getCurriculum } from '../../../lib/curriculum/load';
+import { SITE, url } from '../../../lib/site';
+
+const curriculum = getCurriculum();
+const { meta, modules, specializations } = curriculum;
+---
+
+<BaseLayout title={meta.title} description={meta.subtitle}>
+  <section class="page-head">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Navegação estrutural">
+        <ol>
+          <li><a href="/">Início</a></li>
+          <li><a href="/cursos/">Cursos</a></li>
+          <li aria-current="page">#CódigoFantasma — Python para todos</li>
+        </ol>
+      </nav>
+      <h1>#CódigoFantasma — Python para todos</h1>
+      <p class="lead">Formação integral em Python: do zero à engenharia avançada. Currículo autoral, progressivo e rastreável baseado no PYTHON_ATLAS.</p>
+      <div class="tags" style="margin-top: var(--gap-3);">
+        <span class="tag tag--accent">Núcleo: {meta.coreHours}h</span>
+        <span class="tag">Especializações: {meta.specializationHours}h</span>
+        <span class="tag">Total: {meta.totalHours}h</span>
+        <span class="tag">{meta.moduleCount} módulos</span>
+        <span class="tag">{meta.specializationCount} especializações</span>
+        <span class="tag">{meta.lessonCount} aulas</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <header class="section__head">
+        <div>
+          <p class="eyebrow">Núcleo obrigatório</p>
+          <h2>Módulos M00–M16</h2>
+        </div>
+      </header>
+      <div class="module-strip" role="list" aria-label="Módulos do núcleo obrigatório">
+        {modules.map(module => (
+          <a href={module.href} class="module-row" role="listitem">
+            <span class="module-row__num">M{String(module.number).padStart(2, '0')}</span>
+            <span class="module-row__title">{module.name}</span>
+            <div class="module-row__meta">
+              <span>{module.units.length} unidades</span>
+              <span>{module.lessons.length} aulas</span>
+              <span>{module.hours}h</span>
+            </div>
+            <svg class="module-row__arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--band">
+    <div class="container">
+      <header class="section__head">
+        <div>
+          <p class="eyebrow">Especializações</p>
+          <h2>Trilhas E01–E14</h2>
+        </div>
+        <a href="/curso/python/especializacoes/" class="btn btn--quiet">Ver todas →</a>
+      </header>
+      <div class="grid grid--3">
+        {specializations.map(spec => (
+          <article class="card card--link" href={spec.href}>
+            <div class="card__top">
+              <h3>{spec.id}: {spec.name}</h3>
+              <span class="card__num">{spec.hours}h</span>
+            </div>
+            <p>{spec.description}</p>
+            <div class="card__meta">
+              <span>{spec.units.length} unidades</span>
+              <span>{spec.lessons.length} aulas</span>
+            </div>
+            <div class="tags">
+              {spec.technologies.slice(0, 4).map(t => <span class="tag">{t}</span>)}
+            </div>
+            <div class="card__footer">
+              <span>Pré-req: núcleo completo</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <header class="section__head">
+        <div>
+          <p class="eyebrow">Projetos integradores</p>
+          <h2>Escada de projetos do núcleo</h2>
+        </div>
+      </header>
+      <div class="grid grid--2">
+        {curriculum.projects.filter(p => !p.id.startsWith('pi-e')).map(project => (
+          <article class="project-card">
+            <span class="project-card__roman">{project.id.split('-')[1].toUpperCase()}</span>
+            <div class="project-card__head">
+              <h3>{project.name}</h3>
+              <span class="tag">{project.hours}h</span>
+            </div>
+            <p>{project.description}</p>
+            <div class="project-card__grid">
+              <div class="project-meta">
+                <span class="project-meta__label">Módulo</span>
+                <p>{project.moduleId}</p>
+              </div>
+              <div class="project-meta">
+                <span class="project-meta__label">Critério</span>
+                <p>Nota mínima {project.passingScore}/100</p>
+              </div>
+            </div>
+            <a href={project.href} class="btn btn--sm btn--quiet" style="width: fit-content;">Ver detalhes →</a>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--band">
+    <div class="container">
+      <header class="section__head">
+        <h2>Começar agora</h2>
+      </header>
+      <div class="btn-group" style="justify-content: center; flex-wrap: wrap;">
+        <a href="/curso/python/modulos/m00/" class="btn btn--primary btn--lg">Iniciar M00: Lógica e Algoritmos</a>
+        <a href="/progresso/" class="btn btn--ghost btn--lg">Ver meu progresso</a>
+        <a href="/busca/?course=python" class="btn btn--ghost btn--lg">Buscar conteúdo</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

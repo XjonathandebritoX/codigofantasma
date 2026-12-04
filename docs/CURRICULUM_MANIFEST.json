@@ -1,0 +1,649 @@
+{
+  "course": {
+    "id": "python",
+    "name": "#CódigoFantasma — Python para todos",
+    "slug": "python",
+    "version": "1.0.0",
+    "totalHours": 3415,
+    "coreHours": 1415,
+    "specializationHours": 2000,
+    "moduleCount": 17,
+    "specializationCount": 14,
+    "unitCount": 207,
+    "lessonCount": 820,
+    "language": "pt-BR",
+    "license": "MIT",
+    "sourceDocument": "PYTHON_ATLAS_Formacao_Integral.docx",
+    "extractedAt": "2026-12-03T19:00:00.000Z",
+    "lastValidatedAt": "2026-12-03T19:00:00.000Z"
+  },
+  "modules": [
+    {
+      "id": "M00",
+      "number": 0,
+      "name": "Ciência da Computação, Lógica e Algoritmos",
+      "slug": "m00",
+      "hours": 50,
+      "units": 5,
+      "lessons": 16,
+      "startPosition": 1,
+      "status": "pending",
+      "unitsList": [
+        { "id": "M00.U01", "number": 1, "name": "Computação e pensamento computacional", "lessons": 4, "hours": 12.5 },
+        { "id": "M00.U02", "number": 2, "name": "Representação de informações", "lessons": 4, "hours": 12.5 },
+        { "id": "M00.U03", "number": 3, "name": "Lógica proposicional e de predicados", "lessons": 4, "hours": 12.5 },
+        { "id": "M00.U04", "number": 4, "name": "Algoritmos e complexidade", "lessons": 2, "hours": 6.25 },
+        { "id": "M00.U05", "number": 5, "name": "Projeto integrador: autômato celular", "lessons": 2, "hours": 6.25 }
+      ]
+    },
+    {
+      "id": "M01",
+      "number": 1,
+      "name": "Linux, Terminal, Ambiente de Desenvolvimento e Git",
+      "slug": "m01",
+      "hours": 60,
+      "units": 5,
+      "lessons": 20,
+      "startPosition": 17,
+      "status": "pending",
+      "unitsList": [
+        { "id": "M01.U01", "number": 1, "name": "Linux e terminal", "lessons": 4, "hours": 12 },
+        { "id": "M01.U02", "number": 2, "name": "Gerenciamento de arquivos e permissões", "lessons": 4, "hours": 12 },
+        { "id": "M01.U03", "number": 3, "name": "Processos, serviços e systemd", "lessons": 4, "hours": 12 },
+        { "id": "M01.U04", "number": 4, "name": "Ambiente de desenvolvimento Python", "lessons": 4, "hours": 12 },
+        { "id": "M01.U05", "number": 5, "name": "Git e GitHub", "lessons": 4, "hours": 12 }
+      ]
+    },
+    {
+      "id": "M02",
+      "number": 2,
+      "name": "Python: Sintaxe, Semântica e Fundamentos",
+      "slug": "m02",
+      "hours": 80,
+      "units": 8,
+      "lessons": 32,
+      "startPosition": 37,
+      "status": "pending",
+      "unitsList": [
+        { "id": "M02.U01", "number": 1, "name": "Interpretador e execução", "lessons": 4, "hours": 10 },
+        { "id": "M02.U02", "number": 2, "name": "Elementos da linguagem e identificadores", "lessons": 4, "hours": 10 },
+        { "id": "M02.U03", "number": 3, "name": "Variáveis, objetos e tipos fundamentais", "lessons": 4, "hours": 10 },
+        { "id": "M02.U04", "number": 4, "name": "Operadores e expressões", "lessons": 4, "hours": 10 },
+        { "id": "M02.U05", "number": 5, "name": "Strings e representação textual", "lessons": 4, "hours": 10 },
+        { "id": "M02.U06", "number": 6, "name": "Conversões e entrada/saída", "lessons": 4, "hours": 10 },
+        { "id": "M02.U07", "number": 7, "name": "Tipos e operações built-in", "lessons": 4, "hours": 10 },
+        { "id": "M02.U08", "number": 8, "name": "Consolidação dos fundamentos", "lessons": 4, "hours": 10 }
+      ]
+    },
+    {
+      "id": "M03",
+      "number": 3,
+      "name": "Controle de Fluxo, Estruturas de Dados e Funções",
+      "slug": "m03",
+      "hours": 100,
+      "units": 10,
+      "lessons": 40,
+      "startPosition": 69,
+      "status": "pending",
+      "unitsList": [
+        { "id": "M03.U01", "number": 1, "name": "Estruturas condicionais", "lessons": 4, "hours": 10 },
+        { "id": "M03.U02", "number": 2, "name": "Estruturas de repetição", "lessons": 4, "hours": 10 },
+        { "id": "M03.U03", "number": 3, "name": "Listas e tuplas", "lessons": 4, "hours": 10 },
+        { "id": "M03.U04", "number": 4, "name": "Dicionários e conjuntos", "lessons": 4, "hours": 10 },
+        { "id": "M03.U05", "number": 5, "name": "Funções: definição e chamada", "lessons": 4, "hours": 10 },
+        { "id": "M03.U06", "number": 6, "name": "Escopo, closures e funções de ordem superior", "lessons": 4, "hours": 10 },
+        { "id": "M03.U07", "number": 7, "name": "Generators, iteradores e protocolo de iteração", "lessons": 4, "hours": 10 },
+        { "id": "M03.U08", "number": 8, "name": "Recursão e programação funcional", "lessons": 4, "hours": 10 },
+        { "id": "M03.U09", "number": 9, "name": "Tratamento de erros e exceções", "lessons": 4, "hours": 10 },
+        { "id": "M03.U10", "number": 10, "name": "Consolidação: algoritmos clássicos", "lessons": 4, "hours": 10 }
+      ]
+    },
+    {
+      "id": "M04",
+      "number": 4,
+      "name": "Modularização, Biblioteca Padrão, Arquivos e Exceções",
+      "slug": "m04",
+      "hours": 70,
+      "units": 7,
+      "lessons": 28,
+      "startPosition": 109,
+      "status": "pending",
+      "unitsList": [
+        { "id": "M04.U01", "number": 1, "name": "Módulos e pacotes", "lessons": 4, "hours": 10 },
+        { "id": "M04.U02", "number": 2, "name": "Biblioteca padrão: utilitários", "lessons": 4, "hours": 10 },
+        { "id": "M04.U03", "number": 3, "name": "Biblioteca padrão: dados e texto", "lessons": 4, "hours": 10 },
+        { "id": "M04.U04", "number": 4, "name": "Arquivos e serialização", "lessons": 4, "hours": 10 },
+        { "id": "M04.U05", "number": 5, "name": "Exceções avançadas e debugging", "lessons": 4, "hours": 10 },
+        { "id": "M04.U06", "number": 6, "name": "Logging, profiling e ferramentas", "lessons": 4, "hours": 10 },
+        { "id": "M04.U07", "number": 7, "name": "Projeto: CLI utilitária", "lessons": 4, "hours": 10 }
+      ]
+    },
+    {
+      "id": "M05",
+      "number": 5,
+      "name": "Programação Orientada a Objetos e Modelo de Dados",
+      "slug": "m05",
+      "hours": 70,
+      "units": 7,
+      "lessons": 28,
+      "startPosition": 137,
+      "status": "pending",
+      "unitsList": [
+        { "id": "M05.U01", "number": 1, "name": "Classes, objetos e herança", "lessons": 4, "hours": 10 },
+        { "id": "M05.U02", "number": 2, "name": "Modelo de dados: protocolos e ABCs", "lessons": 4, "hours": 10 },
+        { "id": "M05.U03", "number": 3, "name": "Descritores, properties e metaclasses", "lessons": 4, "hours": 10 },
+        { "id": "M05.U04", "number": 4, "name": "Composição, mixins e padrões", "lessons": 4, "hours": 10 },
+        { "id": "M05.U05", "number": 5, "name": "Dataclasses, attrs e validação", "lessons": 4, "hours": 10 },
+        { "id": "M05.U06", "number": 6, "name": "POO avançada: MRO, slots, __dunder__", "lessons": 4, "hours": 10 },
+        { "id": "M05.U07", "number": 7, "name": "Projeto: domínio rico", "lessons": 4, "hours": 10 }
+      ]
+    },
+    {
+      "id": "M06",
+      "number": 6,
+      "name": "Python Avançado, Typing, Metaprogramação e Internals",
+      "slug": "m06",
+      "hours": 100,
+      "units": 9,
+      "lessons": 36,
+      "startPosition": 165,
+      "status": "pending",
+      "unitsList": [
+        { "id": "M06.U01", "number": 1, "name": "Type hints: fundamentos", "lessons": 4, "hours": 11.1 },
+        { "id": "M06.U02", "number": 2, "name": "Generics, TypeVars, protocols", "lessons": 4, "hours": 11.1 },
+        { "id": "M06.U03", "number": 3, "name": "Metaprogramação: decorators, class decorators", "lessons": 4, "hours": 11.1 },
+        { "id": "M06.U04", "number": 4, "name": "Metaclasses avançadas", "lessons": 4, "hours": 11.1 },
+        { "id": "M06.U05", "number": 5, "name": "Internals: bytecode, AST, sys, inspect", "lessons": 4, "hours": 11.1 },
+        { "id": "M06.U06", "number": 6, "name": "Concorrência: threading, multiprocessing", "lessons": 4, "hours": 11.1 },
+        { "id": "M06.U07", "number": 7, "name": "Async/await: event loop, tasks, streams", "lessons": 4, "hours": 11.1 },
+        { "id": "M06.U08", "number": 8, "name": "Performance: profiling, C extensions", "lessons": 4, "hours": 11.1 },
+        { "id": "M06.U09", "number": 9, "name": "Projeto: biblioteca tipada", "lessons": 4, "hours": 11.1 }
+      ]
+    },
+    {
+      "id": "M07",
+      "number": 7,
+      "name": "Engenharia de Software, Testes e Qualidade",
+      "slug": "m07",
+      "hours": 110,
+      "units": 10,
+      "lessons": 40,
+      "startPosition": 201,
+      "status": "pending",
+      "unitsList": [
+        { "id": "M07.U01", "number": 1, "name": "Princípios SOLID, GRASP, clean code", "lessons": 4, "hours": 11 },
+        { "id": "M07.U02", "number": 2, "name": "Arquitetura: camadas, hexagonal, DDD", "lessons": 4, "hours": 11 },
+        { "id": "M07.U03", "number": 3, "name": "Testes: unitários, property-based, mutation", "lessons": 4, "hours": 11 },
+        { "id": "M07.U04", "number": 4, "name": "Testes: integração, contratos, E2E", "lessons": 4, "hours": 11 },
+        { "id": "M07.U05", "number": 5, "name": "CI/CD: pipelines, quality gates", "lessons": 4, "hours": 11 },
+        { "id": "M07.U06", "number": 6, "name": "Empacotamento: pyproject, wheels, publishing", "lessons": 4, "hours": 11 },
+        { "id": "M07.U07", "number": 7, "name": "Dependências: lockfiles, supply chain", "lessons": 4, "hours": 11 },
+        { "id": "M07.U08", "number": 8, "name": "Documentação: Sphinx, MkDocs, ADRs", "lessons": 4, "hours": 11 },
+        { "id": "M07.U09", "number": 9, "name": "Refatoração segura e code review", "lessons": 4, "hours": 11 },
+        { "id": "M07.U10", "number": 10, "name": "Projeto: biblioteca pública", "lessons": 4, "hours": 11 }
+      ]
+    },
+    {
+      "id": "M08",
+      "number": 8,
+      "name": "SQL, Bancos de Dados e Persistência",
+      "slug": "m08",
+      "hours": 75,
+      "units": 8,
+      "lessons": 32,
+      "startPosition": 241,
+      "status": "pending",
+      "unitsList": [
+        { "id": "M08.U01", "number": 1, "name": "SQL: DDL, DML, queries", "lessons": 4, "hours": 9.4 },
+        { "id": "M08.U02", "number": 2, "name": "Modelagem relacional e normalização", "lessons": 4, "hours": 9.4 },
+        { "id": "M08.U03", "number": 3, "name": "PostgreSQL: recursos avançados", "lessons": 4, "hours": 9.4 },
+        { "id": "M08.U04", "number": 4, "name": "Transações, isolamento, deadlocks", "lessons": 4, "hours": 9.4 },
+        { "id": "M08.U05", "number": 5, "name": "ORM: SQLAlchemy 2.x", "lessons": 4, "hours": 9.4 },
+        { "id": "M08.U06", "number": 6, "name": "Migrations: Alembic", "lessons": 4, "hours": 9.4 },
+        { "id": "M08.U07", "number": 7, "name": "NoSQL: Redis, MongoDB, quando usar", "lessons": 4, "hours": 9.4 },
+        { "id": "M08.U08", "number": 8, "name": "Projeto: camada de dados", "lessons": 4, "hours": 9.4 }
+      ]
+    },
+    {
+      "id": "M09",
+      "number": 9,
+      "name": "Redes, HTTP, Web e Fundamentos de Frontend",
+      "slug": "m09",
+      "hours": 90,
+      "units": 8,
+      "lessons": 32,
+      "startPosition": 273,
+      "status": "pending",
+      "unitsList": [
+        { "id": "M09.U01", "number": 1, "name": "HTTP/1.1, HTTP/2, HTTP/3", "lessons": 4, "hours": 11.25 },
+        { "id": "M09.U02", "number": 2, "name": "TCP/IP, DNS, TLS, certificados", "lessons": 4, "hours": 11.25 },
+        { "id": "M09.U03", "number": 3, "name": "HTML semântico, CSS moderno, JS básico", "lessons": 4, "hours": 11.25 },
+        { "id": "M09.U04", "number": 4, "name": "Web APIs: fetch, WebSockets, SSE", "lessons": 4, "hours": 11.25 },
+        { "id": "M09.U05", "number": 5, "name": "Segurança Web: CORS, CSP, headers", "lessons": 4, "hours": 11.25 },
+        { "id": "M09.U06", "number": 6, "name": "Performance Web: Core Web Vitals", "lessons": 4, "hours": 11.25 },
+        { "id": "M09.U07", "number": 7, "name": "Acessibilidade: WCAG, ARIA, semântica", "lessons": 4, "hours": 11.25 },
+        { "id": "M09.U08", "number": 8, "name": "Projeto: frontend estático", "lessons": 4, "hours": 11.25 }
+      ]
+    },
+    {
+      "id": "M10",
+      "number": 10,
+      "name": "Backend Profissional com APIs e FastAPI",
+      "slug": "m10",
+      "hours": 100,
+      "units": 8,
+      "lessons": 32,
+      "startPosition": 305,
+      "status": "pending",
+      "unitsList": [
+        { "id": "M10.U01", "number": 1, "name": "FastAPI: routing, dependencies, validation", "lessons": 4, "hours": 12.5 },
+        { "id": "M10.U02", "number": 2, "name": "Pydantic v2: models, serialization", "lessons": 4, "hours": 12.5 },
+        { "id": "M10.U03", "number": 3, "name": "Auth: JWT, OAuth2, scopes, refresh", "lessons": 4, "hours": 12.5 },
+        { "id": "M10.U04", "number": 4, "name": "Database: async SQLAlchemy, migrations", "lessons": 4, "hours": 12.5 },
+        { "id": "M10.U05", "number": 5, "name": "Testing: pytest, httpx, testcontainers", "lessons": 4, "hours": 12.5 },
+        { "id": "M10.U06", "number": 6, "name": "OpenAPI: docs, client generation", "lessons": 4, "hours": 12.5 },
+        { "id": "M10.U07", "number": 7, "name": "Deploy: Docker, Uvicorn, Gunicorn", "lessons": 4, "hours": 12.5 },
+        { "id": "M10.U08", "number": 8, "name": "Projeto: API REST completa", "lessons": 4, "hours": 12.5 }
+      ]
+    },
+    {
+      "id": "M11",
+      "number": 11,
+      "name": "Django, Flask e Arquitetura de Aplicações Web",
+      "slug": "m11",
+      "hours": 80,
+      "units": 7,
+      "lessons": 28,
+      "startPosition": 337,
+      "status": "pending",
+      "unitsList": [
+        { "id": "M11.U01", "number": 1, "name": "Django: MTV, ORM, admin, auth", "lessons": 4, "hours": 11.4 },
+        { "id": "M11.U02", "number": 2, "name": "Django REST Framework: serializers, viewsets", "lessons": 4, "hours": 11.4 },
+        { "id": "M11.U03", "number": 3, "name": "Flask: blueprints, extensions, patterns", "lessons": 4, "hours": 11.4 },
+        { "id": "M11.U04", "number": 4, "name": "Arquitetura: modular, multi-tenant, microservices", "lessons": 4, "hours": 11.4 },
+        { "id": "M11.U05", "number": 5, "name": "Templates: Jinja2, Django templates, HTMX", "lessons": 4, "hours": 11.4 },
+        { "id": "M11.U06", "number": 6, "name": "Background tasks: Celery, Redis, Dramatiq", "lessons": 4, "hours": 11.4 },
+        { "id": "M11.U07", "number": 7, "name": "Projeto: aplicação Django/Flask", "lessons": 4, "hours": 11.4 }
+      ]
+    },
+    {
+      "id": "M12",
+      "number": 12,
+      "name": "Automação, Scraping e Processamento de Documentos",
+      "slug": "m12",
+      "hours": 85,
+      "units": 8,
+      "lessons": 32,
+      "startPosition": 365,
+      "status": "pending",
+      "unitsList": [
+        { "id": "M12.U01", "number": 1, "name": "Scraping: requests, BeautifulSoup, lxml", "lessons": 4, "hours": 10.6 },
+        { "id": "M12.U02", "number": 2, "name": "Scraping dinâmico: Playwright, Selenium", "lessons": 4, "hours": 10.6 },
+        { "id": "M12.U03", "number": 3, "name": "PDF: PyPDF, pdfplumber, reportlab", "lessons": 4, "hours": 10.6 },
+        { "id": "M12.U04", "number": 4, "name": "Office: openpyxl, python-docx, pandas", "lessons": 4, "hours": 10.6 },
+        { "id": "M12.U05", "number": 5, "name": "RPA: automação de UI, idempotência", "lessons": 4, "hours": 10.6 },
+        { "id": "M12.U06", "number": 6, "name": "ETL: extração, transformação, carga", "lessons": 4, "hours": 10.6 },
+        { "id": "M12.U07", "number": 7, "name": "Agendamento: cron, APScheduler, Airflow", "lessons": 4, "hours": 10.6 },
+        { "id": "M12.U08", "number": 8, "name": "Projeto: pipeline de automação", "lessons": 4, "hours": 10.6 }
+      ]
+    },
+    {
+      "id": "M13",
+      "number": 13,
+      "name": "Async, Concorrência, Paralelismo e Sistemas Distribuídos",
+      "slug": "m13",
+      "hours": 85,
+      "units": 7,
+      "lessons": 28,
+      "startPosition": 397,
+      "status": "pending",
+      "unitsList": [
+        { "id": "M13.U01", "number": 1, "name": "Asyncio: tasks, streams, synchronization", "lessons": 4, "hours": 12.1 },
+        { "id": "M13.U02", "number": 2, "name": "Concorrência: threads, processes, executors", "lessons": 4, "hours": 12.1 },
+        { "id": "M13.U03", "number": 3, "name": "Paralelismo: multiprocessing, joblib, ray", "lessons": 4, "hours": 12.1 },
+        { "id": "M13.U04", "number": 4, "name": "Mensageria: RabbitMQ, Kafka, Redis Streams", "lessons": 4, "hours": 12.1 },
+        { "id": "M13.U05", "number": 5, "name": "gRPC, Protocol Buffers, service mesh", "lessons": 4, "hours": 12.1 },
+        { "id": "M13.U06", "number": 6, "name": "Resiliência: retry, circuit breaker, timeout", "lessons": 4, "hours": 12.1 },
+        { "id": "M13.U07", "number": 7, "name": "Projeto: sistema distribuído", "lessons": 4, "hours": 12.1 }
+      ]
+    },
+    {
+      "id": "M14",
+      "number": 14,
+      "name": "Segurança de Aplicações e Programação Defensiva",
+      "slug": "m14",
+      "hours": 70,
+      "units": 6,
+      "lessons": 24,
+      "startPosition": 425,
+      "status": "pending",
+      "unitsList": [
+        { "id": "M14.U01", "number": 1, "name": "OWASP Top 10:2025 + ASVS", "lessons": 4, "hours": 11.7 },
+        { "id": "M14.U02", "number": 2, "name": "Criptografia: hashing, encryption, KMS", "lessons": 4, "hours": 11.7 },
+        { "id": "M14.U03", "number": 3, "name": "Secrets management: Vault, SOPS, env", "lessons": 4, "hours": 11.7 },
+        { "id": "M14.U04", "number": 4, "name": "Secure coding: input validation, sanitization", "lessons": 4, "hours": 11.7 },
+        { "id": "M14.U05", "number": 5, "name": "Supply chain: SBOM, signing, scanning", "lessons": 4, "hours": 11.7 },
+        { "id": "M14.U06", "number": 6, "name": "Projeto: aplicação hardening", "lessons": 4, "hours": 11.7 }
+      ]
+    },
+    {
+      "id": "M15",
+      "number": 15,
+      "name": "Docker, CI/CD, Cloud, Observabilidade e Produção",
+      "slug": "m15",
+      "hours": 100,
+      "units": 8,
+      "lessons": 32,
+      "startPosition": 449,
+      "status": "pending",
+      "unitsList": [
+        { "id": "M15.U01", "number": 1, "name": "Docker: multi-stage, buildx, compose", "lessons": 4, "hours": 12.5 },
+        { "id": "M15.U02", "number": 2, "name": "Kubernetes: pods, services, ingress", "lessons": 4, "hours": 12.5 },
+        { "id": "M15.U03", "number": 3, "name": "CI/CD: GitHub Actions, ArgoCD, Tekton", "lessons": 4, "hours": 12.5 },
+        { "id": "M15.U04", "number": 4, "name": "Cloud: AWS/GCP/Azure, serverless, IaC", "lessons": 4, "hours": 12.5 },
+        { "id": "M15.U05", "number": 5, "name": "Observabilidade: OpenTelemetry, Prometheus, Grafana", "lessons": 4, "hours": 12.5 },
+        { "id": "M15.U06", "number": 6, "name": "Logging estruturado, correlation IDs", "lessons": 4, "hours": 12.5 },
+        { "id": "M15.U07", "number": 7, "name": "Chaos engineering, disaster recovery", "lessons": 4, "hours": 12.5 },
+        { "id": "M15.U08", "number": 8, "name": "Projeto: deploy produção", "lessons": 4, "hours": 12.5 }
+      ]
+    },
+    {
+      "id": "M16",
+      "number": 16,
+      "name": "Projeto Integrador e Consolidação Profissional",
+      "slug": "m16",
+      "hours": 90,
+      "units": 5,
+      "lessons": 16,
+      "startPosition": 481,
+      "status": "pending",
+      "unitsList": [
+        { "id": "M16.U01", "number": 1, "name": "Planejamento: arquitetura, ADRs, riscos", "lessons": 4, "hours": 18 },
+        { "id": "M16.U02", "number": 2, "name": "Implementação: backend + frontend + infra", "lessons": 4, "hours": 18 },
+        { "id": "M16.U03", "number": 3, "name": "Testes: coverage, contracts, chaos", "lessons": 4, "hours": 18 },
+        { "id": "M16.U04", "number": 4, "name": "Documentação: README, runbooks, ADRs", "lessons": 2, "hours": 18 },
+        { "id": "M16.U05", "number": 5, "name": "Apresentação e defesa do projeto", "lessons": 2, "hours": 18 }
+      ]
+    }
+  ],
+  "specializations": [
+    {
+      "id": "E01",
+      "name": "Ciência de Dados e Computação Científica",
+      "slug": "e01",
+      "hours": 180,
+      "units": 6,
+      "lessons": 24,
+      "startPosition": 1,
+      "status": "pending",
+      "unitsList": [
+        { "id": "E01.U01", "number": 1, "name": "NumPy: arrays, broadcasting, ufuncs", "lessons": 4, "hours": 30 },
+        { "id": "E01.U02", "number": 2, "name": "Pandas: Series, DataFrames, IO, time series", "lessons": 4, "hours": 30 },
+        { "id": "E01.U03", "number": 3, "name": "Visualização: Matplotlib, Seaborn, Plotly", "lessons": 4, "hours": 30 },
+        { "id": "E01.U04", "number": 4, "name": "Estatística: inferência, testes, Bayesian", "lessons": 4, "hours": 30 },
+        { "id": "E01.U05", "number": 5, "name": "Computação científica: SciPy, sympy, Numba", "lessons": 4, "hours": 30 },
+        { "id": "E01.U06", "number": 6, "name": "Projeto: análise de dados reprodutível", "lessons": 4, "hours": 30 }
+      ]
+    },
+    {
+      "id": "E02",
+      "name": "Engenharia de Dados e Big Data",
+      "slug": "e02",
+      "hours": 180,
+      "units": 6,
+      "lessons": 24,
+      "startPosition": 25,
+      "status": "pending",
+      "unitsList": [
+        { "id": "E02.U01", "number": 1, "name": "Data engineering: conceitos, pipelines", "lessons": 4, "hours": 30 },
+        { "id": "E02.U02", "number": 2, "name": "Streaming: Kafka, Flink, Spark Structured Streaming", "lessons": 4, "hours": 30 },
+        { "id": "E02.U03", "number": 3, "name": "Data lake: Parquet, Iceberg, Delta Lake", "lessons": 4, "hours": 30 },
+        { "id": "E02.U04", "number": 4, "name": "Orquestração: Airflow, Dagster, Prefect", "lessons": 4, "hours": 30 },
+        { "id": "E02.U05", "number": 5, "name": "Quality: Great Expectations, dbt tests", "lessons": 4, "hours": 30 },
+        { "id": "E02.U06", "number": 6, "name": "Projeto: pipeline E2E", "lessons": 4, "hours": 30 }
+      ]
+    },
+    {
+      "id": "E03",
+      "name": "Machine Learning e Deep Learning",
+      "slug": "e03",
+      "hours": 220,
+      "units": 8,
+      "lessons": 32,
+      "startPosition": 49,
+      "status": "pending",
+      "unitsList": [
+        { "id": "E03.U01", "number": 1, "name": "ML clássico: scikit-learn, pipelines", "lessons": 4, "hours": 27.5 },
+        { "id": "E03.U02", "number": 2, "name": "Feature engineering, selection, preprocessing", "lessons": 4, "hours": 27.5 },
+        { "id": "E03.U03", "number": 3, "name": "Model evaluation, CV, hyperparameter tuning", "lessons": 4, "hours": 27.5 },
+        { "id": "E03.U04", "number": 4, "name": "Deep Learning: PyTorch, tensors, autograd", "lessons": 4, "hours": 27.5 },
+        { "id": "E03.U05", "number": 5, "name": "CNNs, RNNs, Transformers basics", "lessons": 4, "hours": 27.5 },
+        { "id": "E03.U06", "number": 6, "name": "Training: optimization, regularization, callbacks", "lessons": 4, "hours": 27.5 },
+        { "id": "E03.U07", "number": 7, "name": "Applied DL: vision, NLP, tabular", "lessons": 4, "hours": 27.5 },
+        { "id": "E03.U08", "number": 8, "name": "ML Engineering: packaging, serving, monitoring", "lessons": 4, "hours": 27.5 }
+      ]
+    },
+    {
+      "id": "E04",
+      "name": "IA Generativa, LLMs, RAG e Engenharia de Agentes",
+      "slug": "e04",
+      "hours": 180,
+      "units": 8,
+      "lessons": 32,
+      "startPosition": 81,
+      "status": "pending",
+      "unitsList": [
+        { "id": "E04.U01", "number": 1, "name": "LLM architecture: transformers, attention", "lessons": 4, "hours": 22.5 },
+        { "id": "E04.U02", "number": 2, "name": "Inference: APIs, local (Ollama, vLLM)", "lessons": 4, "hours": 22.5 },
+        { "id": "E04.U03", "number": 3, "name": "Prompt engineering, context engineering", "lessons": 4, "hours": 22.5 },
+        { "id": "E04.U04", "number": 4, "name": "Vector DBs: Chroma, FAISS, Qdrant, Pinecone", "lessons": 4, "hours": 22.5 },
+        { "id": "E04.U05", "number": 5, "name": "RAG: ingestion, retrieval, generation, eval", "lessons": 4, "hours": 22.5 },
+        { "id": "E04.U06", "number": 6, "name": "Agents: LangGraph, CrewAI, MCP, multi-agent", "lessons": 4, "hours": 22.5 },
+        { "id": "E04.U07", "number": 7, "name": "Fine-tuning: LoRA, QLoRA, PEFT, HF Trainer", "lessons": 4, "hours": 22.5 },
+        { "id": "E04.U08", "number": 8, "name": "Production: guardrails, eval, observability", "lessons": 4, "hours": 22.5 }
+      ]
+    },
+    {
+      "id": "E05",
+      "name": "Visão Computacional, NLP, Áudio e Multimodalidade",
+      "slug": "e05",
+      "hours": 180,
+      "units": 6,
+      "lessons": 24,
+      "startPosition": 113,
+      "status": "pending",
+      "unitsList": [
+        { "id": "E05.U01", "number": 1, "name": "Computer Vision: OpenCV, images, video", "lessons": 4, "hours": 30 },
+        { "id": "E05.U02", "number": 2, "name": "Vision models: detection, segmentation, tracking", "lessons": 4, "hours": 30 },
+        { "id": "E05.U03", "number": 3, "name": "NLP: spaCy, transformers, fine-tuning", "lessons": 4, "hours": 30 },
+        { "id": "E05.U04", "number": 4, "name": "Audio: ASR, TTS, diarization, MusicGen", "lessons": 4, "hours": 30 },
+        { "id": "E05.U05", "number": 5, "name": "Multimodal: CLIP, BLIP, GPT-4V, Gemini", "lessons": 4, "hours": 30 },
+        { "id": "E05.U06", "number": 6, "name": "Projeto: pipeline multimodal", "lessons": 4, "hours": 30 }
+      ]
+    },
+    {
+      "id": "E06",
+      "name": "Engenharia de Sistemas e Administração Linux com Python",
+      "slug": "e06",
+      "hours": 190,
+      "units": 7,
+      "lessons": 28,
+      "startPosition": 137,
+      "status": "pending",
+      "unitsList": [
+        { "id": "E06.U01", "number": 1, "name": "Linux internals: kernel, syscalls, /proc, /sys", "lessons": 4, "hours": 27.1 },
+        { "id": "E06.U02", "number": 2, "name": "OS automation: pathlib, subprocess, psutil, inotify", "lessons": 4, "hours": 27.1 },
+        { "id": "E06.U03", "number": 3, "name": "systemd: units, timers, journalctl, drop-ins", "lessons": 4, "hours": 27.1 },
+        { "id": "E06.U04", "number": 4, "name": "D-Bus, udev, hardware events, pyudev", "lessons": 4, "hours": 27.1 },
+        { "id": "E06.U05", "number": 5, "name": "Packaging: APT/RPM, DEB, PyInstaller, Flatpak", "lessons": 4, "hours": 27.1 },
+        { "id": "E06.U06", "number": 6, "name": "Desktop Linux: GTK4, Qt6, PyGObject, portals", "lessons": 4, "hours": 27.1 },
+        { "id": "E06.U07", "number": 7, "name": "Networks, DevOps, security: SSH, Ansible, hardening", "lessons": 4, "hours": 27.1 }
+      ]
+    },
+    {
+      "id": "E07",
+      "name": "Python para LibreOffice e Automação de Escritório",
+      "slug": "e07",
+      "hours": 100,
+      "units": 6,
+      "lessons": 24,
+      "startPosition": 165,
+      "status": "pending",
+      "unitsList": [
+        { "id": "E07.U01", "number": 1, "name": "UNO architecture: services, interfaces, bridges", "lessons": 4, "hours": 16.7 },
+        { "id": "E07.U02", "number": 2, "name": "Macros: internal, external, ScriptForge, APSO", "lessons": 4, "hours": 16.7 },
+        { "id": "E07.U03", "number": 3, "name": "Writer: documents, styles, mail merge, templates", "lessons": 4, "hours": 16.7 },
+        { "id": "E07.U04", "number": 4, "name": "Calc: sheets, formulas, pivot, pandas/SQL", "lessons": 4, "hours": 16.7 },
+        { "id": "E07.U05", "number": 5, "name": "Impress, Draw, Base: slides, diagrams, DB", "lessons": 4, "hours": 16.7 },
+        { "id": "E07.U06", "number": 6, "name": "Engineering: headless, extensions, AI integration", "lessons": 4, "hours": 16.7 }
+      ]
+    },
+    {
+      "id": "E08",
+      "name": "Cibersegurança, OSINT, Forense e Threat Intelligence",
+      "slug": "e08",
+      "hours": 180,
+      "units": 6,
+      "lessons": 24,
+      "startPosition": 189,
+      "status": "pending",
+      "unitsList": [
+        { "id": "E08.U01", "number": 1, "name": "Methodology: ethics, legal, attribution, reporting", "lessons": 4, "hours": 30 },
+        { "id": "E08.U02", "number": 2, "name": "OSINT: search, domains, certs, APIs, scraping", "lessons": 4, "hours": 30 },
+        { "id": "E08.U03", "number": 3, "name": "Intelligence: entities, graphs, correlation, bias", "lessons": 4, "hours": 30 },
+        { "id": "E08.U04", "number": 4, "name": "Threat Intel: IoCs, DNS, reputation, enrichment", "lessons": 4, "hours": 30 },
+        { "id": "E08.U05", "number": 5, "name": "Forensics: evidence, timeline, logs, hash, chain", "lessons": 4, "hours": 30 },
+        { "id": "E08.U06", "number": 6, "name": "Platform: architecture, automation, analysis, audit", "lessons": 4, "hours": 30 }
+      ]
+    },
+    {
+      "id": "E09",
+      "name": "Aplicações Desktop, CLI e Interfaces de Terminal",
+      "slug": "e09",
+      "hours": 100,
+      "units": 5,
+      "lessons": 20,
+      "startPosition": 213,
+      "status": "pending",
+      "unitsList": [
+        { "id": "E09.U01", "number": 1, "name": "CLI pro: argparse, Typer, Click, packaging", "lessons": 4, "hours": 20 },
+        { "id": "E09.U02", "number": 2, "name": "TUI: Rich, Textual, layouts, events, accessibility", "lessons": 4, "hours": 20 },
+        { "id": "E09.U03", "number": 3, "name": "GUI Qt: PySide6, signals/slots, Model/View", "lessons": 4, "hours": 20 },
+        { "id": "E09.U04", "number": 4, "name": "GUI GTK: GTK4, Libadwaita, desktop integration", "lessons": 4, "hours": 20 },
+        { "id": "E09.U05", "number": 5, "name": "Project: desktop + CLI distribution", "lessons": 4, "hours": 20 }
+      ]
+    },
+    {
+      "id": "E10",
+      "name": "IoT, Sistemas Embarcados e Robótica",
+      "slug": "e10",
+      "hours": 120,
+      "units": 5,
+      "lessons": 20,
+      "startPosition": 233,
+      "status": "pending",
+      "unitsList": [
+        { "id": "E10.U01", "number": 1, "name": "Embedded fundamentals: MCUs, RTOS, peripherals", "lessons": 4, "hours": 24 },
+        { "id": "E10.U02", "number": 2, "name": "MicroPython/CircuitPython: GPIO, sensors, actuators", "lessons": 4, "hours": 24 },
+        { "id": "E10.U03", "number": 3, "name": "Communication: UART, I2C, SPI, MQTT, HTTP", "lessons": 4, "hours": 24 },
+        { "id": "E10.U04", "number": 4, "name": "Robotics: motors, kinematics, navigation, Pi GPIO", "lessons": 4, "hours": 24 },
+        { "id": "E10.U05", "number": 5, "name": "IoT systems: edge, gateway, cloud, telemetry", "lessons": 4, "hours": 24 }
+      ]
+    },
+    {
+      "id": "E11",
+      "name": "Finanças Quantitativas e Trading Algorítmico",
+      "slug": "e11",
+      "hours": 100,
+      "units": 5,
+      "lessons": 20,
+      "startPosition": 253,
+      "status": "pending",
+      "unitsList": [
+        { "id": "E11.U01", "number": 1, "name": "Financial math: TVM, returns, risk, volatility", "lessons": 4, "hours": 20 },
+        { "id": "E11.U02", "number": 2, "name": "Market data: APIs, calendars, cleaning, storage", "lessons": 4, "hours": 20 },
+        { "id": "E11.U03", "number": 3, "name": "Strategies: signals, backtesting, bias, costs", "lessons": 4, "hours": 20 },
+        { "id": "E11.U04", "number": 4, "name": "Risk: drawdown, Monte Carlo, bootstrap, benchmarks", "lessons": 4, "hours": 20 },
+        { "id": "E11.U05", "number": 5, "name": "Engineering: architecture, scheduling, monitoring", "lessons": 4, "hours": 20 }
+      ]
+    },
+    {
+      "id": "E12",
+      "name": "Desenvolvimento de Jogos com Python",
+      "slug": "e12",
+      "hours": 70,
+      "units": 4,
+      "lessons": 16,
+      "startPosition": 273,
+      "status": "pending",
+      "unitsList": [
+        { "id": "E12.U01", "number": 1, "name": "Game fundamentals: loop, delta time, input, scenes", "lessons": 4, "hours": 17.5 },
+        { "id": "E12.U02", "number": 2, "name": "Pygame: rendering, sprites, animation, audio, UI", "lessons": 4, "hours": 17.5 },
+        { "id": "E12.U03", "number": 3, "name": "Game logic: physics, ECS, AI, pathfinding, persistence", "lessons": 4, "hours": 17.5 },
+        { "id": "E12.U04", "number": 4, "name": "Project: playable game packaging", "lessons": 4, "hours": 17.5 }
+      ]
+    },
+    {
+      "id": "E13",
+      "name": "Computação de Alto Desempenho e Extensões Nativas",
+      "slug": "e13",
+      "hours": 140,
+      "units": 6,
+      "lessons": 24,
+      "startPosition": 289,
+      "status": "pending",
+      "unitsList": [
+        { "id": "E13.U01", "number": 1, "name": "Performance: profiling, bottlenecks, complexity", "lessons": 4, "hours": 23.3 },
+        { "id": "E13.U02", "number": 2, "name": "NumPy advanced: views, strides, vectorization", "lessons": 4, "hours": 23.3 },
+        { "id": "E13.U03", "number": 3, "name": "C/C++ extensions: Python C API, Cython, ctypes", "lessons": 4, "hours": 23.3 },
+        { "id": "E13.U04", "number": 4, "name": "Rust extensions: PyO3, maturin, ownership", "lessons": 4, "hours": 23.3 },
+        { "id": "E13.U05", "number": 5, "name": "SIMD, kernels, native libraries comparison", "lessons": 4, "hours": 23.3 },
+        { "id": "E13.U06", "number": 6, "name": "Project: native library with tests/docs", "lessons": 4, "hours": 23.3 }
+      ]
+    },
+    {
+      "id": "E14",
+      "name": "Blockchain e Web3 com Python",
+      "slug": "e14",
+      "hours": 60,
+      "units": 3,
+      "lessons": 12,
+      "startPosition": 313,
+      "status": "pending",
+      "unitsList": [
+        { "id": "E14.U01", "number": 1, "name": "Blockchain fundamentals: blocks, consensus, crypto", "lessons": 4, "hours": 20 },
+        { "id": "E14.U02", "number": 2, "name": "Web3.py: providers, contracts, ABI, events, testnets", "lessons": 4, "hours": 20 },
+        { "id": "E14.U03", "number": 3, "name": "Secure engineering: keys, gas, monitoring, audit", "lessons": 4, "hours": 20 }
+      ]
+    }
+  ],
+  "integratorProjects": [
+    { "id": "pi-00", "moduleId": "M00", "name": "Ambiente Linux de desenvolvimento reproduzível", "hours": 10 },
+    { "id": "pi-01", "moduleId": "M02", "name": "Calculadora administrativa e financeira", "hours": 15 },
+    { "id": "pi-07", "moduleId": "M10", "name": "API REST profissional com FastAPI", "hours": 20 },
+    { "id": "pi-16", "moduleId": "M16", "name": "Consolidação profissional: aplicação full-stack deployada", "hours": 30 },
+    { "id": "pi-e01", "moduleId": "E01", "name": "Pipeline de dados científicos", "hours": 20 },
+    { "id": "pi-e03", "moduleId": "E03", "name": "Treinamento, avaliação, serving e operação de modelo ML", "hours": 25 },
+    { "id": "pi-e04", "moduleId": "E04", "name": "Aplicação LLM/RAG/agent em produção", "hours": 25 },
+    { "id": "pi-e06", "moduleId": "E06", "name": "Serviço Linux systemd + CLI + Desktop", "hours": 20 },
+    { "id": "pi-e07", "moduleId": "E07", "name": "Automação documental headless com IA", "hours": 20 },
+    { "id": "pi-e08", "moduleId": "E08", "name": "Plataforma OSINT/Threat Intel automatizada", "hours": 25 },
+    { "id": "pi-e09", "moduleId": "E09", "name": "Aplicação Desktop/CLI/TUI distribuível", "hours": 20 },
+    { "id": "pi-e10", "moduleId": "E10", "name": "Dispositivo IoT conectado com telemetria", "hours": 20 },
+    { "id": "pi-e11", "moduleId": "E11", "name": "Sistema de backtesting quantitativo", "hours": 20 },
+    { "id": "pi-e12", "moduleId": "E12", "name": "Jogo jogável empacotado", "hours": 15 },
+    { "id": "pi-e13", "moduleId": "E13", "name": "Biblioteca nativa (C/Rust) com benchmarks", "hours": 25 },
+    { "id": "pi-e14", "moduleId": "E14", "name": "Smart contract + frontend em testnet", "hours": 15 }
+  ],
+  "validation": {
+    "totalModules": 17,
+    "totalSpecializations": 14,
+    "totalUnits": 207,
+    "totalLessons": 820,
+    "totalHours": 3415,
+    "coreHours": 1415,
+    "specializationHours": 2000,
+    "lastValidated": "2026-12-03T19:00:00.000Z",
+    "validationStatus": "passed"
+  }
+}

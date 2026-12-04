@@ -1,0 +1,171 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE } from '../../lib/site';
+---
+
+<BaseLayout title="Sobre — #CódigoFantasma" description="Conheça o #CódigoFantasma: plataforma educacional open-source de alta qualidade para formação em Python e engenharia de software.">
+  <section class="page-head">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Navegação estrutural">
+        <ol>
+          <li><a href="/">Início</a></li>
+          <li aria-current="page">Sobre</li>
+        </ol>
+      </nav>
+      <h1>Sobre o #CódigoFantasma</h1>
+      <p class="lead">Plataforma educacional open-source de alta qualidade, começando por um curso abrangente de Python e preparada para receber novos cursos futuramente.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="split--hero">
+        <div>
+          <h2>Missão</h2>
+          <p>Democratizar o acesso à formação técnica de excelência em programação e engenharia de software, oferecendo currículo auditável, progressivo e rastreável — gratuitamente.</p>
+          
+          <h2>Princípios</h2>
+          <ul style="display: grid; gap: var(--gap-3); margin-top: var(--gap-3);">
+            <li class="card">
+              <strong>Qualidade pedagógica:</strong> Cada aula ensina efetivamente o conteúdo curricular previsto, com exemplos funcionais, laboratórios reproduzíveis e exercícios progressivos.
+            </li>
+            <li class="card">
+              <strong>Rastreabilidade:</strong> Matriz curricular verificável contra o documento original (PYTHON_ATLAS). Identificadores estáveis, sem placeholders.
+            </li>
+            <li class="card">
+              <strong>Privacidade do aluno:</strong> Progresso salvo localmente (localStorage). Exportação/importação de backup JSON. Zero telemetria, zero rastreadores.
+            </li>
+            <li class="card">
+              <strong>Acessibilidade:</strong> HTML semântico, contraste adequado, navegação por teclado, suporte a <code>prefers-reduced-motion</code> e leitores de tela.
+            </li>
+            <li class="card">
+              <strong>Open source real:</strong> Código MIT no GitHub. Contribuições bem-vindas. Documentação de arquitetura, currículo, testes e CI/CD.
+            </li>
+            <li class="card">
+              <strong>Independência de infraestrutura:</strong> Funciona sem APIs externas, banco de dados, autenticação ou serviços pagos. Deploy estático no Cloudflare Pages.
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h2>Identidade</h2>
+          <ul style="display: grid; gap: var(--gap-3); margin-top: var(--gap-3);">
+            <li class="card">
+              <strong>Marca:</strong> #CódigoFantasma
+            </li>
+            <li class="card">
+              <strong>Primeiro curso:</strong> #CódigoFantasma — Python para todos
+            </li>
+            <li class="card">
+              <strong>Identificador técnico:</strong> codigofantasma
+            </li>
+            <li class="card">
+              <strong>Slug do curso:</strong> python
+            </li>
+            <li class="card">
+              <strong>Licença do software:</strong> MIT
+            </li>
+            <li class="card">
+              <strong>Idioma principal:</strong> Português brasileiro
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--band">
+    <div class="container">
+      <h2>Currículo do primeiro curso</h2>
+      <div class="grid grid--2">
+        <article class="card">
+          <h3>Núcleo obrigatório (M00–M16)</h3>
+          <ul style="margin-top: var(--gap-3); display: grid; gap: var(--gap-2);">
+            <li>M00: Ciência da Computação, Lógica e Algoritmos (50h, 16 aulas)</li>
+            <li>M01: Linux, Terminal, Ambiente de Desenvolvimento e Git (60h, 20 aulas)</li>
+            <li>M02: Python: Sintaxe, Semântica e Fundamentos (80h, 32 aulas)</li>
+            <li>M03: Controle de Fluxo, Estruturas de Dados e Funções (100h, 40 aulas)</li>
+            <li>M04: Modularização, Biblioteca Padrão, Arquivos e Exceções (70h, 28 aulas)</li>
+            <li>M05: Programação Orientada a Objetos e Modelo de Dados (70h, 28 aulas)</li>
+            <li>M06: Python Avançado, Typing, Metaprogramação e Internals (100h, 36 aulas)</li>
+            <li>M07: Engenharia de Software, Testes e Qualidade (110h, 40 aulas)</li>
+            <li>M08: SQL, Bancos de Dados e Persistência (75h, 32 aulas)</li>
+            <li>M09: Redes, HTTP, Web e Fundamentos de Frontend (90h, 32 aulas)</li>
+            <li>M10: Backend Profissional com APIs e FastAPI (100h, 32 aulas)</li>
+            <li>M11: Django, Flask e Arquitetura de Aplicações Web (80h, 28 aulas)</li>
+            <li>M12: Automação, Scraping e Processamento de Documentos (85h, 32 aulas)</li>
+            <li>M13: Async, Concorrência, Paralelismo e Sistemas Distribuídos (85h, 28 aulas)</li>
+            <li>M14: Segurança de Aplicações e Programação Defensiva (70h, 24 aulas)</li>
+            <li>M15: Docker, CI/CD, Cloud, Observabilidade e Produção (100h, 32 aulas)</li>
+            <li>M16: Projeto Integrador e Consolidação Profissional (90h, 16 aulas)</li>
+          </ul>
+          <p class="muted" style="margin-top: var(--gap-3);"><strong>Total:</strong> 1.415h · 126 unidades · 496 aulas</p>
+        </article>
+        <article class="card">
+          <h3>Especializações (E01–E14)</h3>
+          <ul style="margin-top: var(--gap-3); display: grid; gap: var(--gap-2);">
+            <li>E01: Ciência de Dados e Computação Científica (180h, 24 aulas)</li>
+            <li>E02: Engenharia de Dados e Big Data (180h, 24 aulas)</li>
+            <li>E03: Machine Learning e Deep Learning (220h, 32 aulas)</li>
+            <li>E04: IA Generativa, LLMs, RAG e Engenharia de Agentes (180h, 32 aulas)</li>
+            <li>E05: Visão Computacional, NLP, Áudio e Multimodalidade (180h, 24 aulas)</li>
+            <li>E06: Engenharia de Sistemas e Administração Linux com Python (190h, 28 aulas)</li>
+            <li>E07: Python para LibreOffice e Automação de Escritório (100h, 24 aulas)</li>
+            <li>E08: Cibersegurança, OSINT, Forense e Threat Intelligence (180h, 24 aulas)</li>
+            <li>E09: Aplicações Desktop, CLI e Interfaces de Terminal (100h, 20 aulas)</li>
+            <li>E10: IoT, Sistemas Embarcados e Robótica (120h, 20 aulas)</li>
+            <li>E11: Finanças Quantitativas e Trading Algorítmico (100h, 20 aulas)</li>
+            <li>E12: Desenvolvimento de Jogos com Python (70h, 16 aulas)</li>
+            <li>E13: Computação de Alto Desempenho e Extensões Nativas (140h, 24 aulas)</li>
+            <li>E14: Blockchain e Web3 com Python (60h, 12 aulas)</li>
+          </ul>
+          <p class="muted" style="margin-top: var(--gap-3);"><strong>Total:</strong> 2.000h · 81 unidades · 324 aulas</p>
+        </article>
+      </div>
+      <p class="lead" style="margin-top: var(--gap-4); text-align: center;"><strong>Catálogo completo: 3.415h · 207 unidades · 820 aulas</strong></p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>Tecnologias da plataforma</h2>
+      <div class="grid grid--3">
+        <article class="card">
+          <h3>Astro 5</h3>
+          <p>Framework para sites estáticos rápidos. Geração de rotas individuais para cada aula.</p>
+        </article>
+        <article class="card">
+          <h3>TypeScript</h3>
+          <p>Tipagem estrita em todo o código. Schemas Zod para validação de dados curriculares.</p>
+        </article>
+        <article class="card">
+          <h3>CSS Moderno</h3>
+          <p>Custom properties, clamp(), grid/flex, container queries. Design system monocromático.</p>
+        </article>
+        <article class="card">
+          <h3>JavaScript Nativo</h3>
+          <p>Sistema de fantasmas/código, temas, progresso, busca — sem dependências de runtime.</p>
+        </article>
+        <article class="card">
+          <h3>Vitest + Playwright</h3>
+          <p>Testes unitários, de integração e E2E. CI no GitHub Actions.</p>
+        </article>
+        <article class="card">
+          <h3>Cloudflare Pages</h3>
+          <p>Deploy estático global. Previews de PR. Rollback instantâneo.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--band">
+    <div class="container" style="text-align: center;">
+      <h2>Contribua</h2>
+      <p class="lead" style="max-width: 600px; margin: 0 auto var(--gap-4);">O #CódigoFantasma é um projeto comunitário. Sua contribuição — seja corrigindo um typo, adicionando uma referência, melhorando um exercício ou reportando um bug — torna a plataforma melhor para todos.</p>
+      <div class="btn-group" style="justify-content: center; flex-wrap: wrap;">
+        <a href="/contribuindo/" class="btn btn--primary">Guia de contribuição</a>
+        <a href="https://github.com/XjonathandebritoX/codigofantasma/issues" target="_blank" rel="noopener" class="btn btn--ghost">Reportar problema</a>
+        <a href="https://github.com/XjonathandebritoX/codigofantasma/discussions" target="_blank" rel="noopener" class="btn btn--ghost">Discutir ideias</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

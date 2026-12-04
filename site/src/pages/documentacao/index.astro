@@ -1,0 +1,152 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE } from '../../lib/site';
+---
+
+<BaseLayout title="Documentação — #CódigoFantasma" description="Documentação técnica do #CódigoFantasma: arquitetura, currículo, autoria de aulas, manutenção, testes, deployment.">
+  <section class="page-head">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Navegação estrutural">
+        <ol>
+          <li><a href="/">Início</a></li>
+          <li aria-current="page">Documentação</li>
+        </ol>
+      </nav>
+      <h1>Documentação técnica</h1>
+      <p class="lead">Guias para desenvolvedores, autores de conteúdo e mantenedores da plataforma.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid--2">
+        <article class="card card--link" href="/documentacao/arquitetura/">
+          <h3>Arquitetura da plataforma</h3>
+          <p>Visão geral da estrutura: Astro, Content Collections, sistema de temas, progresso local, busca estática, animações.</p>
+        </article>
+        <article class="card card--link" href="/documentacao/curriculo/">
+          <h3>Estrutura curricular</h3>
+          <p>Como o currículo é modelado: módulos, unidades, aulas, especializações, identificadores, metadados, rastreabilidade.</p>
+        </article>
+        <article class="card card--link" href="/documentacao/autoria/">
+          <h3>Autoria de aulas</h3>
+          <p>Guia para escrever aulas: frontmatter, estrutura pedagógica, exemplos, exercícios, referências, validação.</p>
+        </article>
+        <article class="card card--link" href="/documentacao/manutencao/">
+          <h3>Manutenção</h3>
+          <p>Atualização de dependências, versionamento, changelog, migração de currículo, troubleshooting.</p>
+        </article>
+        <article class="card card--link" href="/documentacao/testes/">
+          <h3>Testes e qualidade</h3>
+          <p>Testes unitários (Vitest), E2E (Playwright), validação curricular, auditoria de links, CI/CD.</p>
+        </article>
+        <article class="card card--link" href="/documentacao/deploy/">
+          <h3>Deploy no Cloudflare Pages</h3>
+          <p>Configuração, variáveis de ambiente, previews, produção, rollback, headers de segurança.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--band">
+    <div class="container">
+      <h2>Estrutura do projeto</h2>
+      <pre style="background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--radius); padding: var(--gap-4); overflow-x: auto; font-size: 0.85rem; line-height: 1.6;"><code>codigofantasma/
+├── LICENSE
+├── README.md
+├── CONTRIBUTING.md
+├── SECURITY.md
+├── CHANGELOG.md
+├── .github/
+│   └── workflows/
+│       └── validate.yml
+├── docs/
+│   ├── ARCHITECTURE.md
+│   ├── IMPLEMENTATION_STATUS.md
+│   ├── CURRICULUM_MANIFEST.json
+│   ├── CURRICULUM_TRACEABILITY.md
+│   ├── CONTENT_GUIDELINES.md
+│   ├── DEPLOYMENT.md
+│   └── LICENSES.md
+└── site/
+    ├── .nvmrc
+    ├── package.json
+    ├── package-lock.json
+    ├── astro.config.mjs
+    ├── tsconfig.json
+    ├── public/
+    │   └── brand/
+    ├── src/
+    │   ├── components/
+    │   ├── layouts/
+    │   ├── pages/
+    │   ├── content/
+    │   ├── data/
+    │   ├── styles/
+    │   ├── scripts/
+    │   └── lib/
+    │       ├── curriculum/
+    │       ├── progress/
+    │       └── search.ts
+    └── tests/</code></pre>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>Comandos principais</h2>
+      <div class="grid grid--2">
+        <article class="card">
+          <h3>Desenvolvimento</h3>
+          <pre><code>cd site
+npm ci           # Instalação reproduzível
+npm run dev      # Servidor de desenvolvimento
+npm run check    # TypeScript + Astro check
+npm run test     # Testes unitários (Vitest)
+npm run test:e2e # Testes E2E (Playwright)</code></pre>
+        </article>
+        <article class="card">
+          <h3>Build e validação</h3>
+          <pre><code>npm run curriculum:generate  # Gera currículo do DOCX
+npm run curriculum:check     # Valida integridade
+npm run build                # Build de produção
+npm run preview              # Preview local do build
+npm run audit:links          # Auditoria de links internos
+npm run audit:csp            # Auditoria de CSP</code></pre>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>Variáveis de ambiente</h2>
+      <table style="width: 100%; border-collapse: collapse; font-size: 0.9rem;">
+        <thead>
+          <tr style="border-bottom: 2px solid var(--line); text-align: left;">
+            <th style="padding: var(--gap-2);">Variável</th>
+            <th style="padding: var(--gap-2);">Descrição</th>
+            <th style="padding: var(--gap-2);">Padrão</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom: 1px solid var(--line);">
+            <td style="padding: var(--gap-2); font-family: var(--font-mono);">SITE_URL</td>
+            <td style="padding: var(--gap-2);">URL canônica do site (ex: https://codigofantasma.dev)</td>
+            <td style="padding: var(--gap-2); font-family: var(--font-mono);">https://codigofantasma.dev</td>
+          </tr>
+          <tr style="border-bottom: 1px solid var(--line);">
+            <td style="padding: var(--gap-2); font-family: var(--font-mono);">BASE_PATH</td>
+            <td style="padding: var(--gap-2);">Caminho base para subdiretório (ex: /curso)</td>
+            <td style="padding: var(--gap-2); font-family: var(--font-mono);">/</td>
+          </tr>
+          <tr style="border-bottom: 1px solid var(--line);">
+            <td style="padding: var(--gap-2); font-family: var(--font-mono);">NODE_VERSION</td>
+            <td style="padding: var(--gap-2);">Versão do Node.js (lida do .nvmrc)</td>
+            <td style="padding: var(--gap-2); font-family: var(--font-mono);">22.12.0</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</BaseLayout>

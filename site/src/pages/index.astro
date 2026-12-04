@@ -1,0 +1,170 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE, url } from '../lib/site';
+---
+
+<BaseLayout title="Início" description={SITE.description}>
+  <section class="hero">
+    <div class="container split--hero">
+      <div>
+        <p class="eyebrow">Plataforma educacional open-source</p>
+        <h1><em>#CódigoFantasma</em> — Python para todos</h1>
+        <p class="hero__lead lead">Formação integral em Python: do zero à engenharia avançada. 17 módulos, 14 especializações, 820 aulas, 3.415 horas. Conteúdo autoral, progressivo e rastreável.</p>
+        <div class="hero__actions btn-group">
+          <a href="/curso/python/" class="btn btn--primary">Começar o curso</a>
+          <a href="/cursos/" class="btn btn--ghost">Ver catálogo</a>
+        </div>
+        <p class="hero__footnote">
+          <span aria-hidden="true">✦</span>
+          Licença MIT · Sem rastreadores · Progresso local · Acessível
+        </p>
+      </div>
+      <div class="hero__art" aria-hidden="true">
+        <div class="hero__disc">
+          <img src="/brand/logo.png" alt="Logotipo #CódigoFantasma" />
+        </div>
+        <span class="hero__badge">v1.0.0</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--band">
+    <div class="container">
+      <div class="stats">
+        <div class="stat">
+          <div class="stat__value">17</div>
+          <div class="stat__label">Módulos obrigatórios</div>
+        </div>
+        <div class="stat">
+          <div class="stat__value">14</div>
+          <div class="stat__label">Especializações</div>
+        </div>
+        <div class="stat">
+          <div class="stat__value">820</div>
+          <div class="stat__label">Aulas planejadas</div>
+        </div>
+        <div class="stat">
+          <div class="stat__value">3.415h</div>
+          <div class="stat__label">Carga horária total</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <header class="section__head">
+        <div>
+          <p class="eyebrow">Curso principal</p>
+          <h2>#CódigoFantasma — Python para todos</h2>
+        </div>
+        <a href="/curso/python/" class="btn btn--quiet">Ver grade completa →</a>
+      </header>
+      <div class="grid grid--2">
+        <article class="card card--link" href="/curso/python/modulos/">
+          <div class="card__top">
+            <h3>Núcleo obrigatório</h3>
+            <span class="card__num">M00–M16</span>
+          </div>
+          <p>Fundamentos computacionais, Python puro/avançado, engenharia de software, testes, bancos de dados, Web, automação, segurança, Docker, CI/CD e produção.</p>
+          <div class="card__meta">
+            <span>1.415 horas</span>
+            <span>126 unidades</span>
+            <span>496 aulas</span>
+          </div>
+          <div class="card__footer">
+            <span>Do zero à engenharia</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </article>
+
+        <article class="card card--link" href="/curso/python/especializacoes/">
+          <div class="card__top">
+            <h3>Especializações</h3>
+            <span class="card__num">E01–E14</span>
+          </div>
+          <p>Ciência de dados, engenharia de dados, ML/DL, IA generativa, visão computacional, Linux, LibreOffice, cibersegurança, desktop/CLI, IoT, finanças, jogos, HPC, blockchain.</p>
+          <div class="card__meta">
+            <span>2.000 horas</span>
+            <span>81 unidades</span>
+            <span>324 aulas</span>
+          </div>
+          <div class="card__footer">
+            <span>Aprofundamento livre</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--band">
+    <div class="container">
+      <header class="section__head">
+        <div>
+          <p class="eyebrow">Diferenciais</p>
+          <h2>Por que #CódigoFantasma?</h2>
+        </div>
+      </header>
+      <div class="grid grid--3">
+        <article class="card">
+          <h3>Currículo auditável</h3>
+          <p>Cada aula tem identificador estável, objetivos, tópicos, exercícios, referências e rastreabilidade ao documento original (PYTHON_ATLAS).</p>
+        </article>
+        <article class="card">
+          <h3>Progresso local</h3>
+          <p>Seu avanço fica no navegador (localStorage). Exportação/importação de backup JSON. Nenhum dado enviado a servidores.</p>
+        </article>
+        <article class="card">
+          <h3>Busca offline</h3>
+          <p>Índice estático gerado no build. Funciona no navegador sem API externa, banco de dados ou servidor.</p>
+        </article>
+        <article class="card">
+          <h3>Temas acessíveis</h3>
+          <p>Sistema, Claro (branco puro) e Escuro (preto absoluto). Respeita <code>prefers-color-scheme</code> e <code>prefers-reduced-motion</code>.</p>
+        </article>
+        <article class="card">
+          <h3>Estático e rápido</h3>
+          <p>Astro + geração estática. Deploy no Cloudflare Pages. Sem SSR, banco de dados, autenticação ou APIs pagas.</p>
+        </article>
+        <article class="card">
+          <h3>Open source real</h3>
+          <p>Código MIT no GitHub. Contribuições bem-vindas. Documentação de arquitetura, currículo, testes e CI/CD.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <header class="section__head">
+        <div>
+          <p class="eyebrow">Próximos passos</p>
+          <h2>Comece agora</h2>
+        </div>
+      </header>
+      <div class="grid grid--2">
+        <article class="card card--link" href="/curso/python/modulos/m00/">
+          <div class="card__top">
+            <h3>M00: Ciência da Computação, Lógica e Algoritmos</h3>
+          </div>
+          <p>Raciocínio computacional, decomposição de problemas, representação de soluções. 16 aulas, 50h.</p>
+          <div class="card__footer">
+            <span>Iniciante absoluto</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </article>
+        <article class="card card--link" href="/progresso/">
+          <div class="card__top">
+            <h3>Acompanhar progresso</h3>
+          </div>
+          <p>Veja seu avanço por módulo, unidade, aula e especialização. Importe/exporte backups.</p>
+          <div class="card__footer">
+            <span>Sem cadastro</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,91 @@
+---
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import { getCurriculum } from '../../../../lib/curriculum/load';
+import { SITE } from '../../../../lib/site';
+
+const curriculum = getCurriculum();
+---
+
+<BaseLayout title="Especializações — #CódigoFantasma — Python para todos" description="Catálogo de 14 especializações do #CódigoFantasma — Python para todos. Pré-requisito: núcleo obrigatório completo.">
+  <section class="page-head">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Navegação estrutural">
+        <ol>
+          <li><a href="/">Início</a></li>
+          <li><a href="/cursos/">Cursos</a></li>
+          <li><a href="/curso/python/">#CódigoFantasma — Python para todos</a></li>
+          <li aria-current="page">Especializações</li>
+        </ol>
+      </nav>
+      <h1>Especializações</h1>
+      <p class="lead">Trilhas de aprofundamento independentes. Cada especialização tem pré-requisitos explícitos, projetos de conclusão e progresso isolado do núcleo obrigatório.</p>
+      <div class="tags" style="margin-top: var(--gap-3);">
+        <span class="tag">{curriculum.meta.specializationCount} especializações</span>
+        <span class="tag">{curriculum.meta.specializationHours}h totais</span>
+        <span class="tag">{curriculum.specializations.reduce((sum, s) => sum + s.units.length, 0)} unidades</span>
+        <span class="tag">{curriculum.specializations.reduce((sum, s) => sum + s.lessons.length, 0)} aulas</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid--3">
+        {curriculum.specializations.map(spec => (
+          <article class="card card--link card--accent" href={spec.href}>
+            <div class="card__top">
+              <h3>{spec.id}: {spec.name}</h3>
+              <span class="tag tag--accent">{spec.hours}h</span>
+            </div>
+            <p>{spec.description}</p>
+            <div class="card__meta">
+              <span>{spec.units.length} unidades</span>
+              <span>{spec.lessons.length} aulas</span>
+            </div>
+            <div class="tags">
+              {spec.technologies.slice(0, 5).map(t => <span class="tag">{t}</span>)}
+            </div>
+            <div class="card__footer">
+              <span>Pré-requisito: núcleo completo (M00–M16)</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--band">
+    <div class="container">
+      <header class="section__head">
+        <h2>Como funcionam as especializações</h2>
+      </header>
+      <div class="grid grid--3">
+        <article class="card">
+          <h3>Independentes do núcleo</h3>
+          <p>Não são pré-requisito para conclusão do curso principal. O aluno escolhe conforme sua área de atuação.</p>
+        </article>
+        <article class="card">
+          <h3>Progresso isolado</h3>
+          <p>Marcar aulas como concluídas na especialização não afeta o progresso do núcleo obrigatório.</p>
+        </article>
+        <article class="card">
+          <h3>Projetos de conclusão</h3>
+          <p>Cada especialização culmina em um projeto integrador que valida as competências adquiridas.</p>
+        </article>
+        <article class="card">
+          <h3>Pré-requisitos explícitos</h3>
+          <p>Algumas especializações exigem conhecimentos de outras (ex.: E04 requer E03). Documentado em cada trilha.</p>
+        </article>
+        <article class="card">
+          <h3>Carga horária realista</h3>
+          <p>Inclui estudo guiado, laboratórios, exercícios, projetos e avaliações. Não apenas tempo de vídeo.</p>
+        </article>
+        <article class="card">
+          <h3>Certificação por especialização</h3>
+          <p>Conclusão válida mediante aprovação no projeto integrador (nota mínima 70/100).</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
